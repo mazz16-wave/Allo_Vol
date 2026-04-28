@@ -1,0 +1,52 @@
+[
+  {
+    "id": "n1",
+    "title": "Food Shortage in Downtown Shelter",
+    "category": "Food",
+    "location": { "lat": 34.0522, "lng": -118.2437 },
+    "severity": "high",
+    "peopleAffected": 150,
+    "status": "pending",
+    "description": "The downtown community shelter has run out of non-perishable food items."
+  },
+  {
+    "id": "n2",
+    "title": "Medical Supplies Needed",
+    "category": "Medical",
+    "location": { "lat": 34.0622, "lng": -118.2537 },
+    "severity": "critical",
+    "peopleAffected": 45,
+    "status": "pending",
+    "description": "Urgent requirement for first aid kits and basic medications."
+  },
+  {
+    "id": "n3",
+    "title": "After-school Tutoring",
+    "category": "Education",
+    "location": { "lat": 34.0422, "lng": -118.2337 },
+    "severity": "low",
+    "peopleAffected": 20,
+    "status": "pending",
+    "description": "Need volunteers to help kids with math and science homework."
+  },
+  {
+    "id": "n4",
+    "title": "Clean Water Distribution",
+    "category": "Water",
+    "location": { "lat": 34.0722, "lng": -118.2637 },
+    "severity": "high",
+    "peopleAffected": 300,
+    "status": "pending",
+    "description": "Water main break left the neighborhood without clean drinking water."
+  },
+  {
+    "id": "n5",
+    "title": "Elderly Care Support",
+    "category": "Care",
+    "location": { "lat": 34.0322, "lng": -118.2237 },
+    "severity": "medium",
+    "peopleAffected": 12,
+    "status": "pending",
+    "description": "Assistance needed for daily chores and companionship for elderly residents."
+  }
+]

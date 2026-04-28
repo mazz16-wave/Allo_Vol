@@ -1,0 +1,42 @@
+[
+  {
+    "id": "v1",
+    "name": "Alex Johnson",
+    "skills": ["Medical", "First Aid"],
+    "availability": "Weekends",
+    "location": { "lat": 34.0600, "lng": -118.2500 },
+    "assignedNeedId": null
+  },
+  {
+    "id": "v2",
+    "name": "Maria Garcia",
+    "skills": ["Food", "Logistics", "Driving"],
+    "availability": "Evenings",
+    "location": { "lat": 34.0550, "lng": -118.2450 },
+    "assignedNeedId": null
+  },
+  {
+    "id": "v3",
+    "name": "James Smith",
+    "skills": ["Education", "Mentoring"],
+    "availability": "Afternoons",
+    "location": { "lat": 34.0400, "lng": -118.2300 },
+    "assignedNeedId": null
+  },
+  {
+    "id": "v4",
+    "name": "Linda Chen",
+    "skills": ["Care", "Medical"],
+    "availability": "Mornings",
+    "location": { "lat": 34.0300, "lng": -118.2200 },
+    "assignedNeedId": null
+  },
+  {
+    "id": "v5",
+    "name": "Robert Taylor",
+    "skills": ["Water", "Heavy Lifting", "Logistics"],
+    "availability": "Full-time",
+    "location": { "lat": 34.0700, "lng": -118.2600 },
+    "assignedNeedId": null
+  }
+]

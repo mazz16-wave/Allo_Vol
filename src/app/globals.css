@@ -1,26 +1,105 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-summer-50: #fff8f1;
+  --color-summer-100: #ffeedb;
+  --color-summer-200: #ffd8b4;
+  --color-summer-300: #ffbd82;
+  --color-summer-400: #ff9947;
+  --color-summer-500: #fa7b15;
+  --color-summer-600: #eb6009;
+  --color-summer-700: #c24709;
+  --color-summer-800: #9a380e;
+  --color-summer-900: #7b2f0f;
+  --color-summer-950: #421406;
+
+  --color-ocean-500: #0ea5e9;
+  --color-leaf-500: #10b981;
+
+  --font-sans: var(--font-inter);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #fff8f1; /* summer-50 */
+    --foreground: #421406; /* summer-950 */
+    
+    --card: #ffffff;
+    --card-foreground: #421406;
+    
+    --popover: #ffffff;
+    --popover-foreground: #421406;
+    
+    --primary: #fa7b15; /* summer-500 */
+    --primary-foreground: #ffffff;
+    
+    --secondary: #ffeedb; /* summer-100 */
+    --secondary-foreground: #fa7b15;
+    
+    --muted: #ffd8b4; /* summer-200 */
+    --muted-foreground: #9a380e; /* summer-800 */
+    
+    --accent: #ffbd82; /* summer-300 */
+    --accent-foreground: #421406;
+    
+    --destructive: #ef4444;
+    --destructive-foreground: #ffffff;
+    
+    --border: #ffd8b4;
+    --input: #ffd8b4;
+    --ring: #fa7b15;
+    
+    --radius: 0.75rem;
+  }
+  
+  .dark {
+    --background: #421406; /* summer-950 */
+    --foreground: #fff8f1; /* summer-50 */
+    
+    --card: #7b2f0f; /* summer-900 */
+    --card-foreground: #fff8f1;
+    
+    --popover: #7b2f0f;
+    --popover-foreground: #fff8f1;
+    
+    --primary: #fa7b15;
+    --primary-foreground: #ffffff;
+    
+    --secondary: #9a380e; /* summer-800 */
+    --secondary-foreground: #fff8f1;
+    
+    --muted: #9a380e;
+    --muted-foreground: #ffd8b4; /* summer-200 */
+    
+    --accent: #c24709; /* summer-700 */
+    --accent-foreground: #fff8f1;
+    
+    --destructive: #7f1d1d;
+    --destructive-foreground: #ffffff;
+    
+    --border: #9a380e;
+    --input: #9a380e;
+    --ring: #fa7b15;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+  }
+}
+
+/* Glassmorphism utilities */
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-black/40 backdrop-blur-md border border-white/20 dark:border-white/10;
+  }
+  .glass-card {
+    @apply bg-white/80 dark:bg-summer-900/60 backdrop-blur-lg border border-white/50 dark:border-summer-800 shadow-xl;
+  }
 }
